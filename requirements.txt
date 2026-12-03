@@ -2,6 +2,4 @@
 streamlit
 langchain
 langchain-google-genai
-google-genai
-request
 python-dotenv
